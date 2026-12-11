@@ -4,7 +4,7 @@
 
 Короткий опис підходу: [ONE_PAGER.md](ONE_PAGER.md)
 
-Демо:
+Демо: https://test-task-demo.streamlit.app/
 
 ## Запуск
 
